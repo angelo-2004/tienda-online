@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda de Moda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">CX</div>
+    <nav class="nav">
+        <a href="#">Inicio</a>
+        <a href="#">Colección</a>
+        <a href="#">Novedades</a>
+        <button class="cart-btn" onclick="toggleCart()">🛒 <span id="cart-count">0</span></button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text fade-in">
+        <h1>Party Wears</h1>
+        <p>Moda elegante para cada ocasión</p>
+        <button>Ver colección</button>
+    </div>
+</section>
+
+<section class="products">
+    <h2>Nuevas Llegadas</h2>
+    <div class="product-grid">
+
+        <div class="product-card fade-in">
+            <img src="https://via.placeholder.com/300x400">
+            <h3>Vestido Negro</h3>
+            <p>S/ 120</p>
+            <button onclick="addToCart('Vestido Negro',120)">Agregar</button>
+        </div>
+
+        <div class="product-card fade-in">
+            <img src="https://via.placeholder.com/300x400">
+            <h3>Vestido Verde</h3>
+            <p>S/ 150</p>
+            <button onclick="addToCart('Vestido Verde',150)">Agregar</button>
+        </div>
+
+        <div class="product-card fade-in">
+            <img src="https://via.placeholder.com/300x400">
+            <h3>Vestido Azul</h3>
+            <p>S/ 135</p>
+            <button onclick="addToCart('Vestido Azul',135)">Agregar</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CARRITO -->
+<div class="cart" id="cart">
+    <h3>Carrito</h3>
+    <ul id="cart-items"></ul>
+    <p>Total: S/ <span id="cart-total">0</span></p>
+    <button onclick="checkout()">Pagar</button>
+    <button onclick="clearCart()">Vaciar</button>
+    <button onclick="toggleCart()">Cerrar</button>
+</div>
+
+<footer class="footer">
+    <p>© 2026 Tienda de Moda</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
